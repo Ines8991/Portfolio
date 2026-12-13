@@ -1,6 +1,10 @@
 {
     "AAPL": {
-        "quantite": 82,
-        "prix_achat": 61.829268292682926
+        "quantite": 97,
+        "prix_achat": 71.5979381443299
+    },
+    "MSFT": {
+        "quantite": 25,
+        "prix_achat": 18.0
     }
 }

@@ -34,8 +34,10 @@ def main():
         match choix : 
             case 1 : 
                 ajouter_action(portfolio)
+                sauvegarder_portfolio(portfolio)  # Sauvegarde du portfolio après l'ajout d'une action
             case 2 : 
                 supprimer_action(portfolio)
+                sauvegarder_portfolio(portfolio)  # Sauvegarde du portfolio après la suppression d'une action
             case 3 : 
                   afficher_portfolio(portfolio)
             case 4 : 
